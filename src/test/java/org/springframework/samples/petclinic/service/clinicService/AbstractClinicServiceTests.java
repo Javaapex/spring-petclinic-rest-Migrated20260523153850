@@ -216,7 +216,7 @@ abstract class AbstractClinicServiceTests {
         this.clinicService.deletePet(pet);
         try {
             pet = this.clinicService.findPetById(1);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			pet = null;
 		}
         assertThat(pet).isNull();
@@ -278,7 +278,7 @@ abstract class AbstractClinicServiceTests {
         this.clinicService.deleteVisit(visit);
         try {
         	visit = this.clinicService.findVisitById(1);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			visit = null;
 		}
         assertThat(visit).isNull();
@@ -327,7 +327,7 @@ abstract class AbstractClinicServiceTests {
         this.clinicService.deleteVet(vet);
         try {
         	vet = this.clinicService.findVetById(1);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			vet = null;
 		}
         assertThat(vet).isNull();
@@ -349,7 +349,7 @@ abstract class AbstractClinicServiceTests {
         this.clinicService.deleteOwner(owner);
         try {
         	owner = this.clinicService.findOwnerById(1);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			owner = null;
 		}
         assertThat(owner).isNull();
@@ -406,7 +406,7 @@ abstract class AbstractClinicServiceTests {
         clearCache();
         try {
         	petType = this.clinicService.findPetTypeById(1);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			petType = null;
 		}
         assertThat(petType).isNull();
@@ -468,7 +468,7 @@ abstract class AbstractClinicServiceTests {
         this.clinicService.deleteSpecialty(specialty);
         try {
         	specialty = this.clinicService.findSpecialtyById(specialtyId);
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			specialty = null;
 		}
         assertThat(specialty).isNull();
